@@ -12,6 +12,10 @@
 </p>
 
 <p align="center">
+  <img src="./docs/TapeEdge.gif" width="560" alt="TapeEdge в Windows. Курсор запускает музыку, переключается между задачами, лимитами и настройками. Панель сворачивается в точку и раскрывается при наведении.">
+</p>
+
+<p align="center">
   <a href="https://github.com/natural12341/TapeEdge/releases/latest/download/TapeEdge-Windows.zip">Windows без установки (.zip)</a> ·
   <a href="https://github.com/natural12341/TapeEdge/releases/latest">Релиз и контрольные суммы</a>
 </p>
