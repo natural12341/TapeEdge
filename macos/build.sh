@@ -11,7 +11,8 @@ for arch in arm64 x86_64; do
 done
 exe="$app/Contents/MacOS/TapeEdge"
 xcrun lipo -create build/TapeEdge-arm64 build/TapeEdge-x86_64 -output "$exe"
-xcrun lipo -verify_arch arm64 x86_64 "$exe"
+xcrun lipo "$exe" -verify_arch arm64 x86_64
+cp macos/Edge.icns "$app/Contents/Resources/"
 codesign --force --sign - "$app"
 codesign --verify --strict "$app"
 fixture="$(mktemp -d)"

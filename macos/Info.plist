@@ -2,6 +2,7 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0"><dict>
 <key>CFBundleName</key><string>Tape Edge</string>
+<key>CFBundleIconFile</key><string>Edge.icns</string>
 <key>CFBundleDisplayName</key><string>Tape Edge</string>
 <key>CFBundleIdentifier</key><string>io.github.natural12341.taipage</string>
 <key>CFBundleExecutable</key><string>TapeEdge</string>
