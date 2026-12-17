@@ -63,7 +63,7 @@ static class Audit{
   Directory.CreateDirectory("frames");
   PointF cursor=new PointF(182,229);
   int[] stops={0,10,26,47,63,102,112,148,158,195,206,224,233,269,277,328};
-  PointF[] pos={new PointF(182,229),new PointF(182,229),new PointF(399,229),new PointF(399,229),new PointF(383,121),new PointF(383,121),new PointF(380,208),new PointF(380,208),new PointF(382,290),new PointF(382,290),new PointF(381,360),new PointF(381,360),new PointF(381,360),new PointF(381,360),new PointF(120,390),new PointF(120,390)};
+  PointF[] pos={new PointF(182,229),new PointF(182,229),new PointF(399,229),new PointF(399,229),new PointF(383,121),new PointF(383,121),new PointF(380,208),new PointF(380,208),new PointF(382,290),new PointF(382,290),new PointF(381,360),new PointF(381,360),new PointF(381,360),new PointF(381,360),new PointF(120,424),new PointF(120,424)};
   for(int i=0;i<328;i++){
    int k=0;while(i>=stops[k+1])k++;
    var a=pos[k];var b=pos[k+1];var t=View.Ease((i-stops[k])/(float)(stops[k+1]-stops[k]));
