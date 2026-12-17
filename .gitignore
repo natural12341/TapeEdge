@@ -1,0 +1,15 @@
+build/
+bin/
+obj/
+.DS_Store
+*.exe
+*.zip
+*.pdb
+*.log
+*.jsonl
+.env*
+*.key
+*.p12
+*.pem
+.vscode/
+.idea/
