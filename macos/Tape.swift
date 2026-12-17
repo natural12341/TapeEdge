@@ -42,7 +42,7 @@ enum Page: Int, CaseIterable {
         panel.ignoresMouseEvents = true
         panel.orderFrontRegardless()
         status = NSStatusBar.system.statusItem(withLength:NSStatusItem.squareLength)
-        status?.button?.image = NSImage(systemSymbolName:"music.note.list",accessibilityDescription:"Tape Edge")
+        status?.button?.image = NSImage(systemSymbolName:"music.note.list",accessibilityDescription:"TapeEdge")
         let menu = NSMenu()
         for (text, action) in [("Музыка    ⌃⌥M",#selector(toggle)),("Настройки",#selector(settings)),("Перенести сюда",#selector(here)),("Свернуть",#selector(collapse)),("Выйти",#selector(quit))] {
             menu.addItem(withTitle:text,action:action,keyEquivalent:"").target = self
@@ -261,9 +261,9 @@ struct Widget: View {
     }
     var policy: some View {
         HStack{
-            Button("Конфиденциальность"){edge.link("https://github.com/natural12341/taipage/blob/main/PRIVACY.md")}
+            Button("Конфиденциальность"){edge.link("https://github.com/natural12341/TapeEdge/blob/main/PRIVACY.md")}
             Spacer()
-            Button("Условия"){edge.link("https://github.com/natural12341/taipage/blob/main/TERMS.md")}
+            Button("Условия"){edge.link("https://github.com/natural12341/TapeEdge/blob/main/TERMS.md")}
         }.font(.caption).foregroundColor(.secondary)
     }
 }

@@ -1,38 +1,38 @@
-<h1 align="center">Tape Edge</h1>
+<h1 align="center">TapeEdge</h1>
 
 <p align="center">Музыка, задачи и лимиты Codex у края экрана</p>
 
 <p align="center">
-  <a href="https://github.com/natural12341/taipage/releases/latest/download/TapeEdge-Setup.exe"><img src="./download-windows.svg" alt="Скачать для Windows 10 и 11 — установщик TapeEdge-Setup.exe" width="370"></a>
+  <a href="https://github.com/natural12341/TapeEdge/releases/latest/download/TapeEdge-Setup.exe"><img src="./download-windows.svg" alt="Скачать для Windows 10 и 11 — установщик TapeEdge-Setup.exe" width="370"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/natural12341/taipage/releases/latest/download/TapeEdge-Setup.exe"><strong>Скачать установщик Windows (.exe)</strong></a> ·
-  <a href="https://github.com/natural12341/taipage/releases/latest/download/TapeEdge-macOS.zip"><strong>Скачать для macOS</strong></a>
+  <a href="https://github.com/natural12341/TapeEdge/releases/latest/download/TapeEdge-Setup.exe"><strong>Скачать установщик Windows (.exe)</strong></a> ·
+  <a href="https://github.com/natural12341/TapeEdge/releases/latest/download/TapeEdge-macOS.zip"><strong>Скачать для macOS</strong></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/natural12341/taipage/releases/latest/download/TapeEdge-Windows.zip">Windows без установки (.zip)</a> ·
-  <a href="https://github.com/natural12341/taipage/releases/latest">Релиз и контрольные суммы</a>
+  <a href="https://github.com/natural12341/TapeEdge/releases/latest/download/TapeEdge-Windows.zip">Windows без установки (.zip)</a> ·
+  <a href="https://github.com/natural12341/TapeEdge/releases/latest">Релиз и контрольные суммы</a>
 </p>
 
 Миниатюрная панель у правого края экрана. Наведите курсор на белую точку, чтобы переключить трек или проверить, закончилась ли задача в Codex. Уведите курсор, чтобы освободить экран. Щелчок по значку закрепляет раздел.
 
 ## Windows 10 22H2 / 11 x64
 
-1. Скачайте и откройте **[TapeEdge-Setup.exe](https://github.com/natural12341/taipage/releases/latest/download/TapeEdge-Setup.exe)**. Если запущена переносная копия, сначала выйдите из неё через меню в трее.
+1. Скачайте и откройте **[TapeEdge-Setup.exe](https://github.com/natural12341/TapeEdge/releases/latest/download/TapeEdge-Setup.exe)**. Если запущена переносная копия, сначала выйдите из неё через меню в трее.
 2. Выберите, нужны ли ярлык на рабочем столе и автозапуск. Нажмите **Установить**.
-3. Нажмите **Завершить**. Плеер откроется у правого края экрана. Позже его можно вызвать через **Пуск → Tape Edge** или **Ctrl + Alt + M**.
+3. Нажмите **Завершить**. Плеер откроется у правого края экрана. Позже его можно вызвать через **Пуск → TapeEdge** или **Ctrl + Alt + M**.
 
-Установка выполняется для текущего пользователя. Программа не подписана сертификатом издателя, поэтому Windows может показать предупреждение. Сверьте SHA-256 с [контрольными суммами релиза](https://github.com/natural12341/taipage/releases/latest/download/SHA256SUMS.txt). Для удаления закройте виджет и найдите Tape Edge в разделе «Приложения» параметров Windows.
+Установка выполняется для текущего пользователя. Программа не подписана сертификатом издателя, поэтому Windows может показать предупреждение. Сверьте SHA-256 с [контрольными суммами релиза](https://github.com/natural12341/TapeEdge/releases/latest/download/SHA256SUMS.txt). Для удаления закройте виджет и найдите TapeEdge в разделе «Приложения» параметров Windows.
 
-**Без установки** можно распаковать [ZIP для Windows](https://github.com/natural12341/taipage/releases/latest/download/TapeEdge-Windows.zip) и запустить `Tape Edge\TapeEdge.exe`. Переносная версия не создаёт ярлыки.
+**Без установки** можно распаковать [ZIP для Windows](https://github.com/natural12341/TapeEdge/releases/latest/download/TapeEdge-Windows.zip) и запустить `TapeEdge\TapeEdge.exe`. Переносная версия не создаёт ярлыки.
 
 Нужен .NET Framework 4.8. Виджет работает с настольным приложением Яндекс Музыки через системную медиасессию. При наличии поддержки доступны обложка, пауза, переключение и перемотка. Перетащите точку на другой монитор или выберите монитор и масштаб через шестерёнку. Меню открывается правой кнопкой на виджете или его значке в трее.
 
 ## macOS 13 и новее · Apple Silicon и Intel
 
-Распакуйте ZIP и переместите Tape Edge.app в «Программы». Меню доступно в строке меню. Подведите курсор к точке справа или нажмите Control + Option + M при запущенном приложении. Выбор монитора и автозапуск доступны в настройках.
+Распакуйте ZIP и переместите TapeEdge.app в «Программы». Меню доступно в строке меню. Подведите курсор к точке справа или нажмите Control + Option + M при запущенном приложении. Выбор монитора и автозапуск доступны в настройках.
 
 Кнопки macOS посылают команды предыдущего трека, воспроизведения или паузы и следующего трека активному системному плееру, включая браузер. Для этого macOS может попросить «Универсальный доступ». Плеер выбирается системой. Для открытия Яндекс Музыки есть отдельная кнопка. Если приложение не найдено в «Программах», откроется браузер. Здесь нет обложки и перемотки Windows.
 

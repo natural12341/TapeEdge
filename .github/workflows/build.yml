@@ -1,4 +1,4 @@
-name: Build Tape Edge
+name: Build TapeEdge
 on:
   push:
     branches: [main]

@@ -7,6 +7,9 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 using System.Diagnostics;
 using System.Linq;
+[assembly: System.Reflection.AssemblyTitle("TapeEdge")]
+[assembly: System.Reflection.AssemblyProduct("TapeEdge")]
+[assembly: System.Reflection.AssemblyFileVersion("1.0.2.0")]
 namespace Tape {
 class Edge:Form{
  internal readonly View ui=new View();
@@ -49,7 +52,7 @@ class Edge:Form{
   if((m.Msg==0x7e||m.Msg==0x2e0||m.Msg==0x1a)&&IsHandleCreated&&!closing)BeginInvoke((Action)Position);
  }
  public Edge(){
-  AutoScaleMode=AutoScaleMode.None;Text="Tape Edge";TopMost=true;ShowInTaskbar=false;FormBorderStyle=FormBorderStyle.None;StartPosition=FormStartPosition.Manual;
+  AutoScaleMode=AutoScaleMode.None;Text="TapeEdge";TopMost=true;ShowInTaskbar=false;FormBorderStyle=FormBorderStyle.None;StartPosition=FormStartPosition.Manual;
   try{
    var v=File.ReadAllText(prefs).Split(',');
    int y=int.Parse(v[0]),z=int.Parse(v[1]);if(y>=0&&y<3&&z>=0&&z<3){ui.place=y;ui.zoom=z;}
@@ -75,9 +78,9 @@ class Edge:Form{
   cm.Items.Add("Вернуть к правому краю здесь",null,(s,e)=>{MoveTo(Screen.FromPoint(Cursor.Position),1);SelectPanel(3,true);});
   cm.Items.Add("Свернуть",null,(s,e)=>Collapse());
   cm.Items.Add(new ToolStripSeparator());
-  cm.Items.Add("Выйти из Tape Edge",null,(s,e)=>Close());
+  cm.Items.Add("Выйти из TapeEdge",null,(s,e)=>Close());
   cm.Opened+=(s,e)=>menu=true;cm.Closed+=(s,e)=>menu=false;
-  tray.Text="Tape Edge";tray.Icon=Icon.ExtractAssociatedIcon(Application.ExecutablePath);tray.ContextMenuStrip=cm;
+  tray.Text="TapeEdge";tray.Icon=Icon.ExtractAssociatedIcon(Application.ExecutablePath);tray.ContextMenuStrip=cm;
   tray.MouseClick+=(s,e)=>{if(e.Button==MouseButtons.Left){if(ui.pinned>=0)Collapse();else SelectPanel(3,true);}};
   MouseUp+=(s,e)=>{if(e.Button==MouseButtons.Right)cm.Show(Cursor.Position);};
   clock.Tick+=(s,e)=>Step();
@@ -234,7 +237,7 @@ class Edge:Form{
    data=new Codex();ui.feed=new Feed();nextScan=0;dirty=true;Save();
   }
   if(id>=61&&id<=64){
-   string[] links={"https://tips.tips/000483753","https://github.com/natural12341/taipage/blob/main/PRIVACY.md","https://github.com/natural12341/taipage/blob/main/TERMS.md","mailto:mif@ai-forge.ru"};
+   string[] links={"https://tips.tips/000483753","https://github.com/natural12341/TapeEdge/blob/main/PRIVACY.md","https://github.com/natural12341/TapeEdge/blob/main/TERMS.md","mailto:mif@ai-forge.ru"};
    try{Process.Start(new ProcessStartInfo(links[id-61]){UseShellExecute=true});}catch{Alert("Не удалось открыть ссылку");}
   }
  }
