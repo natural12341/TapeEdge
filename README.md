@@ -1,14 +1,34 @@
-# Tape Edge
+<h1 align="center">Tape Edge</h1>
+
+<p align="center">Музыка, задачи и лимиты Codex у края экрана</p>
+
+<p align="center">
+  <a href="https://github.com/natural12341/taipage/releases/latest/download/TapeEdge-Setup.exe"><img src="./download-windows.svg" alt="Скачать для Windows 10 и 11 — установщик TapeEdge-Setup.exe" width="370"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/natural12341/taipage/releases/latest/download/TapeEdge-Setup.exe"><strong>Скачать установщик Windows (.exe)</strong></a> ·
+  <a href="https://github.com/natural12341/taipage/releases/latest/download/TapeEdge-macOS.zip"><strong>Скачать для macOS</strong></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/natural12341/taipage/releases/latest/download/TapeEdge-Windows.zip">Windows без установки (.zip)</a> ·
+  <a href="https://github.com/natural12341/taipage/releases/latest">Релиз и контрольные суммы</a>
+</p>
 
 Миниатюрная панель у правого края экрана. Наведите курсор на белую точку, чтобы переключить трек или проверить, закончилась ли задача в Codex. Уведите курсор, чтобы освободить экран. Щелчок по значку закрепляет раздел.
 
-**[Скачать для Windows x64](https://github.com/natural12341/taipage/releases/latest/download/TapeEdge-Windows.zip)** · **[Скачать для macOS](https://github.com/natural12341/taipage/releases/latest/download/TapeEdge-macOS.zip)** · [Все релизы и контрольные суммы](https://github.com/natural12341/taipage/releases)
-
 ## Windows 10 22H2 / 11 x64
 
-Распакуйте архив целиком и запустите TapeEdge.exe. Нужен .NET Framework 4.8. Виджет работает с настольным приложением Яндекс Музыки через системную медиасессию. При наличии поддержки доступны обложка, пауза, переключение и перемотка. Перетащите точку на другой монитор или выберите монитор и масштаб через шестерёнку. Меню открывается правой кнопкой на виджете или его значке в трее.
+1. Скачайте и откройте **[TapeEdge-Setup.exe](https://github.com/natural12341/taipage/releases/latest/download/TapeEdge-Setup.exe)**. Если запущена переносная копия, сначала выйдите из неё через меню в трее.
+2. Выберите, нужны ли ярлык на рабочем столе и автозапуск. Нажмите **Установить**.
+3. Нажмите **Завершить**. Плеер откроется у правого края экрана. Позже его можно вызвать через **Пуск → Tape Edge** или **Ctrl + Alt + M**.
 
-Для автозапуска по желанию создайте ярлык TapeEdge.exe с аргументом --startup в папке shell:startup. Для вызова музыки создайте ярлык с аргументом --summon в shell:programs и в свойствах ярлыка назначьте Ctrl + Alt + M. Оставьте папку с программой на месте. Эти ярлыки не создаются автоматически.
+Установка выполняется для текущего пользователя. Программа не подписана сертификатом издателя, поэтому Windows может показать предупреждение. Сверьте SHA-256 с [контрольными суммами релиза](https://github.com/natural12341/taipage/releases/latest/download/SHA256SUMS.txt). Для удаления закройте виджет и найдите Tape Edge в разделе «Приложения» параметров Windows.
+
+**Без установки** можно распаковать [ZIP для Windows](https://github.com/natural12341/taipage/releases/latest/download/TapeEdge-Windows.zip) и запустить `Tape Edge\TapeEdge.exe`. Переносная версия не создаёт ярлыки.
+
+Нужен .NET Framework 4.8. Виджет работает с настольным приложением Яндекс Музыки через системную медиасессию. При наличии поддержки доступны обложка, пауза, переключение и перемотка. Перетащите точку на другой монитор или выберите монитор и масштаб через шестерёнку. Меню открывается правой кнопкой на виджете или его значке в трее.
 
 ## macOS 13 и новее · Apple Silicon и Intel
 
@@ -16,7 +36,7 @@
 
 Кнопки macOS посылают команды предыдущего трека, воспроизведения или паузы и следующего трека активному системному плееру, включая браузер. Для этого macOS может попросить «Универсальный доступ». Плеер выбирается системой. Для открытия Яндекс Музыки есть отдельная кнопка. Если приложение не найдено в «Программах», откроется браузер. Здесь нет обложки и перемотки Windows.
 
-Сборки Windows не имеют подписи издателя. Для macOS применена локальная подпись ad hoc без Apple Developer ID и нотариального заверения. Система может заблокировать запуск. Проверяйте происхождение и суммы файлов. Если система блокирует сборку, можно собрать её самостоятельно из проверенных исходников. Не отключайте системную защиту.
+Для macOS применена локальная подпись ad hoc без Apple Developer ID и нотариального заверения. Система может заблокировать запуск. Проверяйте происхождение и суммы файлов. Если система блокирует сборку, можно собрать её самостоятельно из проверенных исходников. Не отключайте системную защиту.
 
 ## Codex
 
@@ -25,6 +45,7 @@
 ## Сборка
 
 - Windows. Из корня проекта в PowerShell запустите `./windows/build.ps1`. Результат появится в windows/bin. Для проверки интерфейса используйте `./windows/build.ps1 -Verify`, затем `./windows/bin/Verify.exe --check`.
+- Установщик Windows. После сборки программы откройте `windows/setup.iss` в Inno Setup 6.7.4 и нажмите **Compile** или выполните `ISCC.exe windows/setup.iss`. Результат появится в `build/TapeEdge-Setup.exe`.
 - macOS. Нужны Xcode или Command Line Tools со Swift 6. В корне проекта выполните `bash macos/build.sh`. Скрипт собирает обе архитектуры, проверяет локальную подпись и запускает проверку на демонстрационных данных. Архив появится в build.
 
 [Конфиденциальность](PRIVACY.md) · [Условия](TERMS.md) · [Лицензия](LICENSE.md) · [Безопасность](SECURITY.md) · [Контакты](CONTACT.md)

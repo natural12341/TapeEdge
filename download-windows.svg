@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="370" height="72" viewBox="0 0 370 72" role="img" aria-labelledby="title">
+  <title id="title">Скачать для Windows · EXE</title>
+  <rect x="1" y="1" width="368" height="70" rx="19" fill="#54e6bd" stroke="#1db88f" stroke-width="2"/>
+  <g fill="#071511">
+    <path d="M24 23h12v12H24zm15 0h12v12H39zM24 38h12v12H24zm15 0h12v12H39z"/>
+    <text x="69" y="34" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="21">Скачать для Windows</text>
+    <text x="70" y="53" font-family="Segoe UI,Arial,sans-serif" font-size="13">Windows 10 / 11 · x64 · Установщик EXE</text>
+  </g>
+  <circle cx="330" cy="36" r="21" fill="#091713"/>
+  <path d="M330 25v15m-7-6 7 7 7-7m-15 12h16" fill="none" stroke="#54e6bd" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
